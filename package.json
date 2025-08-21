@@ -1,0 +1,28 @@
+{
+  "name": "clean-todo",
+  "version": "1.0.0",
+  "description": "¡Genial! 🚀 Vamos a arrancar con el **To-Do App en Clean Architecture (Node + Express + TypeScript)**.\r La idea es que la primera versión sea **súper simple**, para que veas cómo separar las capas.",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.3.0",
+    "jest": "^30.0.5",
+    "ts-jest": "^29.4.1",
+    "tsx": "^4.20.4",
+    "typescript": "^5.9.2"
+  }
+}

@@ -1,0 +1,11 @@
+POST http://localhost:8888/tasks HTTP/1.1
+Content-Type: application/json
+
+{
+    "title":"tarea n°1"
+}
+###
+GET http://localhost:8888/tasks HTTP/1.1
+
+###
+PATCH  http://localhost:8888/tasks/2648dcc4-988e-4d61-8719-9bf612df0026/toggle HTTP/1.1
