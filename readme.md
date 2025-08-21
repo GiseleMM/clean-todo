@@ -233,7 +233,6 @@ Después podemos mejorarla:
 
 ---
 
-¿Querés que en el próximo paso te muestre cómo hacer **tests unitarios con Jest** para los casos de uso, o preferís antes agregar **persistencia en archivo JSON**?
 ¡Perfecto! 🙌 Vamos a agregar **tests unitarios con Jest** para probar los **casos de uso**.
 En Clean Architecture lo ideal es testear la lógica de negocio (use cases y entidades), no Express ni la DB directamente.
 
